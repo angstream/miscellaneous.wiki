@@ -1,2 +1,2 @@
 
-Some demo pages written React, JavaScript and classic ASP
+Some demo pages written React, JavaScript and VBScript
